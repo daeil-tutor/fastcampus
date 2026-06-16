@@ -1,0 +1,112 @@
+/* ==========================================================================
+   spacing.css
+   Figma 파일: 패스트캠퍼스 실습 디자인 시스템
+   파일 키: TyHIRM96agsiPYsydx8bUb
+   자동 생성 금지 — 이 파일은 Figma 변수와 동기화된 수동 관리 파일입니다.
+   ========================================================================== */
+
+:root {
+  /* -------------------------------------------------------------------------
+     Primitives — Spacing
+     Figma 원본값은 단위 없는 숫자. CSS에서 px 단위로 적용.
+     ------------------------------------------------------------------------- */
+  --spacing-0: 0px;
+  --spacing-2: 2px;
+  --spacing-4: 4px;
+  --spacing-8: 8px;
+  --spacing-12: 12px;
+  --spacing-16: 16px;
+  --spacing-24: 24px;
+  --spacing-32: 32px;
+  --spacing-40: 40px;
+  --spacing-48: 48px;
+  --spacing-64: 64px;
+
+  /* -------------------------------------------------------------------------
+     Primitives — Typography Size
+     Figma 원본값은 단위 없는 숫자. CSS에서 px 단위로 적용.
+     ------------------------------------------------------------------------- */
+  --font-size-12: 12px;
+  --font-size-13: 13px;
+  --font-size-14: 14px;
+  --font-size-16: 16px;
+  --font-size-18: 18px;
+  --font-size-20: 20px;
+  --font-size-24: 24px;
+  --font-size-32: 32px;
+
+  /* -------------------------------------------------------------------------
+     Primitives — Typography Line Height
+     ------------------------------------------------------------------------- */
+  --line-height-18: 18px;
+  --line-height-20: 20px;
+  --line-height-21: 21px;
+  --line-height-24: 24px;
+  --line-height-27: 27px;
+  --line-height-30: 30px;
+  --line-height-36: 36px;
+  --line-height-48: 48px;
+
+  /* -------------------------------------------------------------------------
+     Primitives — Typography Font Weight
+     ------------------------------------------------------------------------- */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+
+  /* -------------------------------------------------------------------------
+     Primitives — Typography Font Family
+     ------------------------------------------------------------------------- */
+  --font-family-base: "Pretendard", sans-serif;
+
+  /* -------------------------------------------------------------------------
+     Semantic — Typography Composite
+     display: 큰 제목 / title: 중간 제목 / body: 본문 / caption: 캡션
+     ------------------------------------------------------------------------- */
+
+  /* Display */
+  --text-display-lg-size: var(--font-size-32);
+  --text-display-lg-line-height: var(--line-height-48);
+  --text-display-lg-weight-bold: var(--font-weight-bold);
+  --text-display-lg-weight-regular: var(--font-weight-regular);
+
+  --text-display-sm-size: var(--font-size-24);
+  --text-display-sm-line-height: var(--line-height-36);
+  --text-display-sm-weight-bold: var(--font-weight-bold);
+  --text-display-sm-weight-regular: var(--font-weight-regular);
+
+  /* Title */
+  --text-title-lg-size: var(--font-size-20);
+  --text-title-lg-line-height: var(--line-height-30);
+  --text-title-lg-weight-bold: var(--font-weight-bold);
+  --text-title-lg-weight-regular: var(--font-weight-regular);
+
+  --text-title-sm-size: var(--font-size-18);
+  --text-title-sm-line-height: var(--line-height-27);
+  --text-title-sm-weight-bold: var(--font-weight-bold);
+  --text-title-sm-weight-regular: var(--font-weight-regular);
+
+  /* Body */
+  --text-body-lg-size: var(--font-size-16);
+  --text-body-lg-line-height: var(--line-height-24);
+  --text-body-lg-weight-bold: var(--font-weight-bold);
+  --text-body-lg-weight-regular: var(--font-weight-regular);
+
+  --text-body-sm-size: var(--font-size-14);
+  --text-body-sm-line-height: var(--line-height-21);
+  --text-body-sm-weight-bold: var(--font-weight-bold);
+  --text-body-sm-weight-regular: var(--font-weight-regular);
+
+  /* Caption */
+  --text-caption-lg-size: var(--font-size-13);
+  --text-caption-lg-line-height: var(--line-height-20);
+  --text-caption-lg-weight-bold: var(--font-weight-bold);
+  --text-caption-lg-weight-medium: var(--font-weight-medium);
+  --text-caption-lg-weight-regular: var(--font-weight-regular);
+
+  --text-caption-sm-size: var(--font-size-12);
+  --text-caption-sm-line-height: var(--line-height-18);
+  --text-caption-sm-weight-bold: var(--font-weight-bold);
+  --text-caption-sm-weight-medium: var(--font-weight-medium);
+  --text-caption-sm-weight-regular: var(--font-weight-regular);
+}
